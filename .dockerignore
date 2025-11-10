@@ -1,0 +1,9 @@
+*.pt
+__pycache__/
+.venv/
+env/
+*.ipynb
+*.ipynb_checkpoints/
+*.pkl
+.DS_Store
+.git/

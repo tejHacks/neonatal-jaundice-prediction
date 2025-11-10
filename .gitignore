@@ -1,0 +1,31 @@
+# Ignore model weights and datasets
+*jaundice
+*.zip
+*.ipynb
+*.jpg
+*.jpeg
+*.png
+*.csv
+test_img.jpg
+
+# Ignore venvs
+venv/
+env/
+.venv/
+jaundice-env/
+
+# Bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+
+# OS and editor junk
+.DS_Store
+*.swp
+*.swo
+
+# Ignore refactored or backup files
+*process (2).py
+Untitled.ipynb
+jaundice-fe/
+*lumicare
